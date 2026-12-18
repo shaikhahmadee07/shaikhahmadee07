@@ -262,15 +262,10 @@ January 2025 – December 2026
 GPA: 3.8/4.0
 
 Relevant Coursework:
-
 Mergers & Acquisitions – Deal Structuring, Valuation & Synergies
-
 Corporate Finance
-
 Investment Analysis – Valuation
-
 Credit Risk
-
 International Financial Markets
 
 **Chartered Accountant (ACA)**
