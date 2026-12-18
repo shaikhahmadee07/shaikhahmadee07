@@ -2,7 +2,7 @@
 
 **Chartered Accountant (ACA) | MS Finance | US CPA Candidate| Audit & Assurance | Financial Analysis | Corporate Finance**
 
-I'm a Chartered Accountant (ACA) and MS Finance graduate from Baruch College, Zicklin School of Business, with nearly three years of Public accounting experience at Deloitte.
+I'm a qualified Chartered Accountant (ACA) and MS Finance graduate from Baruch College, Zicklin School of Business, with nearly three years of Public accounting experience at Deloitte.
 
 My professional background spans external audit, technical accounting, U.S. GAAP financial reporting, SEC Filings, SOX internal controls, and financial analysis. I currently work with the Corporate Administration team at the Metropolitan Transportation Authority (MTA) / Long Island Rail Road (LIRR), contributing to audit, policy, data analytics, and process improvement initiatives.
 
