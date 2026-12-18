@@ -71,7 +71,7 @@ CA Internship | August 2015 – August 2018
 ****Organization:** Metropolitan Transportation Authority (MTA) – LIRR
 **Tools:** Power BI, Excel**
 
-Co-developing an MTA-wide audit repository and Power BI analytics dashboard consolidating OIG and New York State Comptroller reports across multiple agencies.
+Developing an MTA-wide audit repository and Power BI analytics dashboard consolidating OIG and New York State Comptroller reports across multiple agencies.
 
 Organizing audit findings and recommendations across agencies and oversight sources.
 
