@@ -254,9 +254,7 @@ Synergy Analysis
 
 **🎓 Education & Professional Credentials**
 
-**Master of Science in Finance (STEM)**
-
-**Baruch College – Zicklin School of Business | New York, NY**
+**Master of Science in Finance (STEM) | Baruch College – Zicklin School of Business | New York, NY**
 January 2025 – December 2026
 
 GPA: 3.8/4.0
@@ -268,19 +266,13 @@ Investment Analysis – Valuation
 Credit Risk
 International Financial Markets
 
-**Chartered Accountant (ACA)**
-
-**Institute of Chartered Accountants of India (ICAI) | September 2021**
+**Chartered Accountant (ACA) | Institute of Chartered Accountants of India (ICAI) | September 2021**
 
 Completed the Chartered Accountancy qualification, including three years of professional training covering accounting, auditing, taxation, and financial analysis.
 
-**Bachelor of Commerce**
+**Bachelor of Commerce | University of Lucknow | August 2015**
 
-**University of Lucknow | August 2015**
-
-**U.S. CPA**
-
-**CPA Exam Candidate | Meets the 150+ credit-hour educational requirement.**
+**U.S. CPA | CPA Exam Candidate | Meets the 150+ credit-hour educational requirement.**
 
 **🏆 Awards & Recognition**
 
